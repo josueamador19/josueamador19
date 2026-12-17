@@ -48,6 +48,6 @@ Agenda, expediente, recetas y odontograma en una sola plataforma, con un schema 
 
 ## 📫 Contacto
 
-- 🌐 Portafolio: oscaramador.vercel.app
+- 🌐 Portafolio: https://www.oscaramador.vercel.app
 - ✉️ amadoroscar6919@gmail.com
 - 💼https://www.linkedin.com/in/oscar-amador-736b2b413/
